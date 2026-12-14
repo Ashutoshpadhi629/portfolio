@@ -28,7 +28,7 @@ const Projects = () => {
             className="py-3 px-5 border border-slate-700 rounded-md w-fit h-full flex flex-col justify-evenly items-stretch space-y-4"
             key={items.name}
           >
-            <a href="https://webinar.gg/" target="_blank">
+            <a href="https://webinar.gg/" target="_blank" rel="noreferrer">
               <img
                 src={items.img}
                 alt="preview"
@@ -41,7 +41,7 @@ const Projects = () => {
               <p className="text-sm">{items.description}</p>
 
               <button className="text-white bg-gradient-to-r from-purple-500 via-purple-600 to-purple-700 hover:bg-gradient-to-br focus:ring-4 focus:outline-none focus:ring-purple-300 dark:focus:ring-purple-800 font-medium rounded-lg text-sm px-10 py-5 text-center me-2 mb-2 my-4 ">
-                <a href="https://webinar.gg/" target="_blank">
+                <a href="https://webinar.gg/" target="_blank" rel="noreferrer">
                   Live
                 </a>
               </button>
